@@ -1,0 +1,157 @@
+.button-container {
+  display: flex;
+  justify-content: flex-end; /* ดันปุ่มไปขวาสุด */
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+
+.button-add {
+  display: inline-block;
+  width: 7rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.button-add:hover {
+  background-color: #2563eb;
+}
+
+
+/* ปรับปุ่มเป็นปุ่มธรรมดา */
+.form-file-input {
+  display: inline-block;  /* หรือใช้ .form-file-button แยกก็ได้ */
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  background-color: #3b82f6; /* สีปุ่ม */
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+.form-file-input:hover {
+  background-color: #2563eb; /* สีเข้มเมื่อ hover */
+}
+
+.form-button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;  
+  gap: 0.5rem; /* ✅ แนะนำให้ใส่ระยะห่าง */
+
+}
+
+.button-save {
+  display: inline-block;
+  width: 6rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  background-color: #14bb4c; /* ✅ สีเขียว */
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+.button-save:hover {
+  background-color: #0c8f38;
+}
+
+.button-cancel{
+  display: inline-block;  /* หรือใช้ .form-file-button แยกก็ได้ */
+  width: 6rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  background-color: #bb1414; /* สีปุ่ม */
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+.button-cancel:hover {
+  background-color: #8f0c0c; /* สีเข้มเมื่อ hover */
+}
+
+
+
+/* Group ปุ่ม */
+.search-button-group {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+text-align: center;
+}
+
+/* ปุ่มค้นหา */
+.button-search {
+  background-color: #1EA1F1;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  width: 7rem;
+}
+
+.button-search:hover {
+  background-color: #0C7CD5;
+}
+
+/* ปุ่มล้างค่า */
+.button-reset {
+  background-color: #f1dc1e;
+  color: #333333;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  width: 7rem;
+}
+
+.button-reset:hover {
+  background-color: #ddc911;
+
+}
+
+/* container ของปุ่ม */
+.action-buttons {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+  align-items: stretch; /* เปลี่ยนจาก center → stretch */
+  height: 100%;         /* ให้สูงเท่ากับ <td> */
+}
+
+/* ปุ่ม */
+.action-buttons button {
+  flex: 1;               /* ให้ปุ่มขยายเต็ม container */
+  max-width: 4rem;       /* ปรับตามความกว้างที่ต้องการ */
+  border-radius: 0.25rem;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Style ปุ่ม */
+.btn-view { background: #60a5fa; color: #fff; }
+.btn-edit { background: #fbbf24; color: #fff; }
+.btn-delete { background: #ef4444; color: #fff; }
+
+.btn-view:hover { background: #3b82f6; }
+.btn-edit:hover { background: #f59e0b; }
+.btn-delete:hover { background: #dc2626; }

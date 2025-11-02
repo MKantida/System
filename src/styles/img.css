@@ -1,0 +1,21 @@
+/* src/styles/img.css */
+.logo {
+  height: 3.5rem;
+  width: 3.5rem;   
+  object-fit: contain;  /* ให้รูปไม่บิด */
+}
+.img-system{
+  width: 100%;
+  object-fit: contain;  /* ให้รูปไม่บิด */
+  border-radius: 1rem;
+}
+
+.img-mat {
+  width: 5rem;
+  height: 5rem;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto; /* เอาไว้กรณีอีโก้จัดกลางไม่สำเร็จ */
+}
+
+

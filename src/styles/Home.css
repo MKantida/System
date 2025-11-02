@@ -1,0 +1,52 @@
+/*src\styles\Home.css*/
+.home-container {
+  background-color: white;
+  padding: 1.5rem; /* p-6 */
+  border-radius: 1rem; /* rounded-xl */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow */
+}
+
+.home-title {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700; /* font-bold */
+  color: #1d4ed8; /* text-blue-700 */
+  margin-bottom: 0.75rem; /* mb-3 */
+}
+
+.home-text {
+  color: #4b5563; /* text-gray-600 */
+}
+
+.grid-container {
+  width: 100%;
+  display: grid;
+  gap: 3rem; /* เว้นช่องเล็กลง จาก 1rem → 0.75rem */
+  grid-template-columns: repeat(1, 1fr); /* mobile เริ่ม 1 คอล */
+  margin: 0 auto; /* จัดให้อยู่ตรงกลาง */
+  justify-items: center;  /* จัด grid-item ให้อยู่กึ่งกลางแนวนอน */
+  align-items: center;    /* (ถ้าต้องการ) จัดให้อยู่กึ่งกลางแนวตั้ง */
+}
+
+@media (min-width: 1000px) { /* tablet/desktop */
+  .grid-container {
+
+    grid-template-columns: repeat(3, minmax(150px, 1fr)); 
+       gap: 3rem;
+  }
+
+}
+
+
+.grid-item {
+  width: 10rem;
+  background-color: antiquewhite;
+ box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgb(0, 0, 0);
+  border-radius: 1rem;
+}
+
+
+.grid-item:hover {
+ box-shadow: 0 0 10px 1px #d088fd;
+}
